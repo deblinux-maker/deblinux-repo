@@ -1,0 +1,5 @@
+Component: main
+Origin: Deblinux
+Label: Deblinux-Security
+Architecture: amd64
+Description: Repository ufficiale per gli script di sicurezza di Deblinux

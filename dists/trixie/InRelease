@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Deblinux
+Label: Deblinux-Security
+Codename: trixie
+Date: Tue, 03 Feb 2026 15:24:36 UTC
+Architectures: amd64
+Components: main
+Description: Repository ufficiale per gli script di sicurezza di Deblinux
+MD5Sum:
+ 6ff169640c86ac3b8b6aae05a2932ef5 488 main/binary-amd64/Packages
+ 7eb3ae278367cc1c112ca08f616f2010 353 main/binary-amd64/Packages.gz
+ 2e8e8ff24518cb2b5acb892391f8c375 152 main/binary-amd64/Release
+SHA1:
+ 4a7edffaa8f2f95ff373546c0e1083a15149e2dd 488 main/binary-amd64/Packages
+ 500230e5d5c128337f27558602f5c4b2d5ce5cbb 353 main/binary-amd64/Packages.gz
+ ee4efd8bf239a8dbddbefd33fd63a4d0215cd2d7 152 main/binary-amd64/Release
+SHA256:
+ f0f5f204e00af752de1aace98836ced773a6aef9a175acfbb0aacd7e452a647a 488 main/binary-amd64/Packages
+ c5a9a52b4ee748bff260bad7f60d89b8fe54b4ec90a6c55c16c387c97422eb0f 353 main/binary-amd64/Packages.gz
+ 0747eda5beae0ec5e5199e9ddb22f2c400784a8874d3268df72e29a7456d9748 152 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEC0m7ZRro/0Nil8MqnTAnRc3nB3wFAmmCEzkACgkQnTAnRc3n
+B3z+wg/6AjDlfVPvjd3+iJh4pKM+ug5kqKPx8jCBWPz1j8HWjnro04pva2PrJBrw
+E+P/D44HOVq5+YFDOo/SOYskXzymUpq5rp1fZAZxMrmv+o5qylBZrgmYvMWNz7zJ
+scJNvkdtf7uKcTsiYQcSY+Ub9wmFEJC8gL96t4abHos09dx2yzbG0wMZ8o9PZLoQ
+vVwTsso0zxs5uLt+rZafhhy0/B8npPGDrmRRQo2CU+ZeaK27lSEwTfTuXsxbk3mJ
+Cfce32xKaKMrhH29jA7nwyqjvQcuhiE4O+h+QGCJYLJlo8XdEVrZyIhQenAL7yP6
+j/ExDsQ6/4686iGEkChEtl/6dpPfep2NG2dxV/k5Y6+P6Bxqj8vJ72iJjdT6CUb6
+C1bNZUOIYwHMEqc8RjugMJJ2OqMCSNSFiDxrlBdmvhuf1UT8KYYiekhDI9LlOhJM
+v0NgtK8VQMJEICCTTDala6hvaCAns4Rub2xEuIGRBZkTe5jddRk9b1XFZCwsrv0f
+6LDPk1ew9zd21w2L98zygEBuyfZCmw7vdlC+7uM++QwZKino0vSqCDXwTU+jq8Ry
+Kt+3z3ozmgYI7B1KHduayfC9k1noyUfddUB7SWxXioywV0mY5GnhNjPXW50FMo7V
+fMq2Q9UmkKZxo+j+5RVMHNCGBxOE/mWJ7FGZjNime4erAbv8OvI=
+=KEU1
+-----END PGP SIGNATURE-----

@@ -1,0 +1,7 @@
+Origin: Deblinux
+Label: Deblinux-Security
+Codename: trixie
+Architectures: amd64
+Components: main
+Description: Repository ufficiale per gli script di sicurezza di Deblinux
+SignWith: CDE7077C

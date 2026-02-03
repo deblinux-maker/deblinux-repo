@@ -1,0 +1,13 @@
+Package: deblinux-security-extras
+Version: 1.0
+Architecture: amd64
+Maintainer: Andrea Linux <andrealinux5@gmail.com>
+Priority: optional
+Section: utils
+Filename: pool/main/d/deblinux-security-extras/deblinux-security-extras_1.0_amd64.deb
+Size: 1100
+SHA256: 2806b99258d4db44732daca6a1413f662e3c9fc5ad0f03b5ddf5eb12102cad1e
+SHA1: 7e4475a2f7f3d1f1a7f957fce4f94067d62af050
+MD5sum: 51f40e7f3a8448137a153b4ade767c0d
+Description: Script avanzati di sicurezza per Deblinux (Anti-Fork Bomb e Tor)
+
